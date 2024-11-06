@@ -4,5 +4,11 @@ Welcome to the tecnical-documentation wiki!
 * install git
 * install dita
 
+## tabella
+|titolo|contenuto|
+|--|--|
+| primo capitolo | come formattare in md|
+
+
 # write dita file
 you can write in your editor an xml file, with dita taxonomy

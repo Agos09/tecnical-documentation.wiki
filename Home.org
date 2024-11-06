@@ -1,0 +1,5 @@
+Welcome to the tecnical-documentation wiki!
+
+# prerequisite
+* install git
+* have markdown knowledge
